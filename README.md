@@ -17,8 +17,8 @@ I'm an independent **smart contract auditor** and **Ethereum enthusiast**. Delib
 | --- | --- | --- | --- | --- | --- | --- |
 | 17/11/25 | AlignerZ | Dualguard | Launchpad | [17th](https://x.com/dualguardaudits/status/2013020303929024656?s=20) | 9H/3M/1L | $369.70 |
 | 14/08/26 | Europeum DIDR | HakenProof | DID | [4th](https://hackenproof.com/hackers/Tona?tab=programs) | 1M/1I | $0.00 (Critical only) |
-| 01/09/26 | Alberich Token | HakenProof | ERC20 | [2nd](https://hackenproof.com/hackers/Tona?tab=programs) | 1I | $0.00 (Critical only) |
 | 14/09/26 | RAIN-USDR | HakenProof | CDP | [73rd](./resource/image/rain-usdr-smart-contract-audit-contest-sept-2026.png) | 3H | $148.51 |
+| 07/10/26 | Revert v4lend | Catina | Uniswap V4 hook | Coming soon | 1H/1M/2L | Coming soon |
 
 ## 💰 Bug Bounty
 
